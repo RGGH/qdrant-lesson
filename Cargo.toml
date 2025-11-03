@@ -1,0 +1,17 @@
+[package]
+name = "qdrant-lesson"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+qdrant-client = "1.15"
+tokio = { version = "1", features = ["full"] }
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+reqwest = { version = "0.12", features = ["json"] }
+indicatif = "0.17"
+fastembed = "5.2.0"
+parquet = "53"
+futures-util = "0.3.31"
+bytes = "1.10.1"
